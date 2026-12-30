@@ -240,17 +240,23 @@ a practical digital product.
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
-## 🐍 Contribution Animation
+
+## ⚡ Contribution Journey
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00F5FF&center=true&vCenter=true&width=650&lines=Every+Commit+Matters;Code.+Create.+Contribute.;Innovation+Never+Stops"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake.svg"/>
+  <img width="100%" alt="Neon Contribution Snake" src="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake.svg"/>
 </picture>
 
+**Small Contributions. Continuous Progress.**
+
 </div>
+
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
