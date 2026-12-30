@@ -1,0 +1,129 @@
+
+name: Update Public Repositories
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-repositories:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Update Repository List
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 <<'PYTHON'
+          import urllib.request
+          import json
+          import os
+          import re
+          import html
+
+          username = "Subhra-prakash512"
+          repositories = []
+          page = 1
+
+          while True:
+              url = (
+                  f"https://api.github.com/users/{username}/repos"
+                  f"?type=public&per_page=100&page={page}"
+                  f"&sort=updated&direction=desc"
+              )
+
+              request = urllib.request.Request(
+                  url,
+                  headers={
+                      "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+                      "Accept": "application/vnd.github+json"
+                  }
+              )
+
+              with urllib.request.urlopen(request) as response:
+                  data = json.load(response)
+
+              repositories.extend(data)
+
+              if len(data) < 100:
+                  break
+
+              page += 1
+
+          def clean(value):
+              return html.escape(str(value)).replace("|", "&#124;").replace("\n", " ")
+
+          lines = [
+              f"**Total Public Repositories: {len(repositories)}**",
+              "",
+              "| 📁 Repository | 📝 Description | 💻 Language | ⭐ Stars |",
+              "| :--- | :--- | :--- | :---: |"
+          ]
+
+          for repo in repositories:
+              name = clean(repo["name"])
+              url = repo["html_url"]
+              description = clean(
+                  repo["description"] or "No description available."
+              )
+              language = clean(repo["language"] or "—")
+              stars = repo["stargazers_count"]
+
+              lines.append(
+                  f"| [{name}]({url}) | {description} | {language} | {stars} |"
+              )
+
+          content = "\n".join(lines)
+
+          with open("README.md", "r", encoding="utf-8") as file:
+              readme = file.read()
+
+          pattern = (
+              r"<!-- REPOSITORIES:START -->"
+              r".*?"
+              r"<!-- REPOSITORIES:END -->"
+          )
+
+          replacement = (
+              "<!-- REPOSITORIES:START -->\n\n"
+              + content
+              + "\n\n<!-- REPOSITORIES:END -->"
+          )
+
+          if not re.search(pattern, readme, flags=re.DOTALL):
+              raise RuntimeError("Repository markers not found in README.md")
+
+          readme = re.sub(
+              pattern,
+              lambda match: replacement,
+              readme,
+              flags=re.DOTALL
+          )
+
+          with open("README.md", "w", encoding="utf-8") as file:
+              file.write(readme)
+
+          print(f"Updated {len(repositories)} public repositories.")
+          PYTHON
+
+      - name: Commit and Push Changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if git diff --cached --quiet; then
+            echo "No changes found."
+          else
+            git commit -m "Automatically update public repositories"
+            git push
+          fi
