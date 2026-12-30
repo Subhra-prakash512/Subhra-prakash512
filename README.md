@@ -1,185 +1,309 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:2563EB,70:7C3AED,100:9333EA&height=230&section=header&text=Subhra%20Prakash&fontSize=45&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Developer%20%7C%20QA%20Tester&descSize=18&descAlignY=58"/>
+<!-- ANIMATED HEADER -->
 
-<a href="https://github.com/Subhra-prakash512">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub+Profile!;Software+Developer;Software+%26+Game+Tester;Full+Stack+Development;API+Testing+%26+Automation;Turning+Ideas+Into+Reality" alt="Typing Animation"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:1E3A8A,50:2563EB,75:7C3AED,100:020617&height=260&section=header&text=Subhra%20Prakash%20Maikap&fontSize=38&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Developer%20%7C%20Tester%20%7C%20Creator&descSize=18&descAlignY=55"/>
 
-<br/>
+<!-- ANIMATED INTRODUCTION -->
 
-<img src="https://komarev.com/ghpvc/?username=Subhra-prakash512&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=850&height=65&lines=Hello+World!;Welcome+to+My+Digital+Space;From+Imagination+to+Innovation;Building+What+I+Need;Creating+What+I+Imagine;Turning+Ideas+Into+Reality"/>
 
-<img src="https://img.shields.io/github/followers/Subhra-prakash512?label=FOLLOWERS&style=for-the-badge&color=2563EB"/>
+<br>
+
+
+
+<br><br>
+
+**Life teaches me, challenges shape me, and every experience inspires me to grow.**
 
 </div>
 
-<br/>
+<!-- ANIMATED DIVIDER -->
 
-<!-- ================= ABOUT ME ================= -->
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
 ## 👨‍💻 About Me
 
-I am a passionate computer science student, software developer,
-and freelance software & game tester from India.
+I'm **Subhra Prakash Maikap**, a full-time Computer Applications student, part-time software developer, and freelance QA tester from India.
 
-I enjoy building digital products, exploring new technologies,
-and improving software quality through effective testing.
 
-- 🔭 Developing modern web applications and independent products.
-- 🧪 Experienced in software testing and game testing.
-- 🌱 Continuously learning development and automation technologies.
-- ⚡ Interested in solving real-world problems through technology.
-- 🎮 Passionate about gaming, programming, and innovation.
+I enjoy exploring technology, discovering problems, and developing
+practical solutions. My projects often begin with a personal need,
+a simple question, or an imaginative idea.
 
-<br/>
+I believe that the best way to learn technology is to experiment,
+build, test, and continuously improve.
 
-<!-- ================= TECH STACK ================= -->
+- 💻 I develop solutions based on real-world needs, especially my own.
+- 💡 I transform imaginative ideas into functional applications.
+- 🧪 I explore software quality through testing and analysis.
+- 🎨 I enjoy creating clean and user-friendly digital experiences.
+- 🎮 I am passionate about gaming and technology.
+- 🚀 I am the creator of **GamePriceHunt**.
 
-## ⚡ Technical Skills
-
-<div align="center">
-
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=c,java,python,js,ts,php&theme=dark"/>
-
-<br/>
-
-### Frontend Development
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react&theme=dark"/>
-
-<br/>
-
-### Backend Development
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,php&theme=dark"/>
-
-<br/>
-
-### Database Management
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark"/>
-
-<br/>
-
-### Testing & Development Tools
-
-<img src="https://skillicons.dev/icons?i=postman,git,github,vscode,androidstudio&theme=dark"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Manual_Testing-7C3AED?style=for-the-badge"/>
-
-</div>
-
-<br/>
-
-<!-- ================= QA EXPERIENCE ================= -->
-
-## 🧪 Software Quality Assurance
+<br>
 
 <div align="center">
 
-| Testing Area | Expertise |
-|:---|:---|
-| Software Testing | Functional & Exploratory Testing |
-| Web Testing | UI, Usability & Compatibility |
-| API Testing | Postman & REST APIs |
-| Test Automation | Playwright |
-| Game Testing | Gameplay & Functional Testing |
-| Documentation | Bug Reports & Test Cases |
-
-<br/>
-
-<img src="https://img.shields.io/badge/Test_IO-111827?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Testlio-2563EB?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Testbirds-7C3AED?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Digivante-059669?style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Imagine+the+Possibilities;Design+the+Experience;Develop+the+Solution;Test+the+Quality;Improve+Every+Day"/>
 
 </div>
 
-<br/>
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
-<!-- ================= PROJECTS ================= -->
+## ⚡ My Developer Mindset
 
-## 🚀 Featured Projects
+```javascript
+const developer = {
+    name: "Subhra Prakash Maikap",
+    location: "India",
 
-| Project | Description |
-|:---|:---|
-| [GamePriceHunt](https://gamepricehunt.top) | Game price tracking, comparison and automated price alerts. |
-| BookMyShow Clone | Full-stack movie booking application using MERN. |
-| CronWork | Android application for scheduled URL automation. |
+    roles: [
+        "Developer",
+        "QA Tester",
+        "Product Creator"
+    ],
 
-<br/>
+    interests: [
+        "Technology",
+        "Gaming",
+        "Design",
+        "Problem Solving"
+    ],
 
-<!-- ================= GITHUB STATS ================= -->
+    philosophy: "Build what I need. Create what I imagine.",
+
+    process: function () {
+        return "Imagine → Design → Develop → Test → Improve";
+    },
+
+    
+
+    learning: true
+};
+```
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2200&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=%24+Initializing+creativity...;%24+Exploring+new+ideas...;%24+Building+solutions...;%24+Testing+and+improving...;%24+Innovation+in+progress..."/>
+
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+## 🛠️ Technology & Skills
+
+<div align="center">
+
+### Programming & Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js,php,java,c&theme=dark&perline=6"/>
+
+<br>
+
+`HTML` · `CSS` · `JavaScript` · `PHP` · `Java` · `C`
+
+<br><br>
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark"/>
+
+<br>
+
+`SQL` · `MySQL`
+
+<br><br>
+
+### Testing & Quality Assurance
+
+<img src="https://skillicons.dev/icons?i=postman&theme=dark"/>
+<img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg"/>
+
+<br>
+
+`Postman` · `Jira` · `Manual Testing` · `API Testing`
+
+<br><br>
+
+### Design & Development Tools
+
+<img src="https://skillicons.dev/icons?i=figma,vscode,github&theme=dark"/>
+
+<br>
+
+`Figma` · `VS Code` · `GitHub`
+
+</div>
+
+<br>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+## 🎯 Areas of Interest
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💻 Software Development
+
+- Web Development
+- Responsive Interfaces
+- Database Integration
+- API Integration
+- Problem Solving
+
+</td>
+<td width="50%" valign="top">
+
+### 🧪 Quality Assurance
+
+- Manual Testing
+- Functional Testing
+- Exploratory Testing
+- API Testing
+- Bug Reporting
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🎨 Digital Design
+
+- UI Design
+- Figma Prototyping
+- User Experience
+- Creative Interfaces
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 Product Development
+
+- Idea Exploration
+- Practical Solutions
+- Digital Products
+- Continuous Improvement
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+## 🚀 My Product
+
+<div align="center">
+
+<h2>GamePriceHunt</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1200&color=A78BFA&center=true&vCenter=true&width=650&lines=Track.+Compare.+Save.;Created+for+Gamers;An+Idea+Turned+Into+Reality"/>
+
+<p>
+An independently developed game price tracking and comparison
+platform designed to help gamers make smarter purchasing decisions.
+</p>
+
+<p>
+GamePriceHunt was born from a personal need and developed into
+a practical digital product.
+</p>
+
+**[🌐 Explore GamePriceHunt](https://gamepricehunt.top)**
+
+</div>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
+
+## 📂 Selected Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🚌 Real-Time Bus Tracking
+
+A prototype exploring real-time public transportation
+tracking and location-based solutions.
+
+**[Explore Repository](https://github.com/Subhra-prakash512/Real-Time-Bus-Tracking-System-Prototype-)**
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🌦️ Weather Update
+
+A web-based application designed to provide
+accessible weather information.
+
+**[Explore Repository](https://github.com/Subhra-prakash512/Weather-update)**
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Subhra-prakash512&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=58A6FF&text_color=C9D1D9&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Subhra-prakash512&show_icons=true&theme=transparent&hide_border=true&title_color=818CF8&text_color=94A3B8&icon_color=38BDF8&rank_icon=github"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subhra-prakash512&layout=compact&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subhra-prakash512&layout=compact&theme=transparent&hide_border=true&title_color=818CF8&text_color=94A3B8"/>
 
-<br/><br/>
+<br><br>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Subhra-prakash512&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=Subhra-prakash512&theme=transparent&hide_border=true&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8&sideLabels=94A3B8&dates=64748B&currStreakNum=818CF8&sideNums=818CF8"/>
 
 </div>
 
-<br/>
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
-<!-- ================= ANIMATED SNAKE ================= -->
-
-## 🐍 Contribution Journey
+## 🐍 Contribution Animation
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-snake.svg"/>
-  <img alt="Animated Contribution Snake" src="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake.svg"/>
+  <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/Subhra-prakash512/Subhra-prakash512/output/github-contribution-grid-snake.svg"/>
 </picture>
 
 </div>
 
-<br/>
+<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
-<!-- ================= PHILOSOPHY ================= -->
-
-## 💡 Development Philosophy
+<!-- PERSONAL PHILOSOPHY -->
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=Build+with+Purpose.;Test+with+Precision.;Learn+with+Curiosity.;Improve+Every+Day."/>
+## 💭 Beyond the Code
 
-<br/>
+### "From Imagination to Innovation."
 
-<i>Great software is not just built. It is tested, refined, and continuously improved.</i>
+I believe every great creation begins with a simple idea.
 
-</div>
+Technology gives us the power to transform that idea into
+something meaningful, useful, and real.
 
-<br/>
+<br>
 
-<!-- ================= FOOTER ================= -->
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=750&lines=Imagine+Without+Limits;Build+With+Purpose;Test+With+Precision;Learn+Without+Stopping;Create+Something+Meaningful"/>
 
-<div align="center">
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Thanks+for+visiting+my+profile!;Keep+Learning.+Keep+Building."/>
+**The journey of learning and creating never ends.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:2563EB,70:7C3AED,100:9333EA&height=130&section=footer"/>
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=2000&color=64748B&center=true&vCenter=true&width=600&lines=Thank+you+for+visiting+my+profile!;See+you+in+the+next+innovation."/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,25:1E3A8A,50:2563EB,75:7C3AED,100:020617&height=140&section=footer&animation=fadeIn"/>
 
 </div>
