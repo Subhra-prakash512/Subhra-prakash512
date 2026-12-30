@@ -219,47 +219,22 @@ a practical digital product.
 
 <img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
 
-## 📂 Selected Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🚌 Real-Time Bus Tracking
-
-A prototype exploring real-time public transportation
-tracking and location-based solutions.
-
-**[Explore Repository](https://github.com/Subhra-prakash512/Real-Time-Bus-Tracking-System-Prototype-)**
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🌦️ Weather Update
-
-A web-based application designed to provide
-accessible weather information.
-
-**[Explore Repository](https://github.com/Subhra-prakash512/Weather-update)**
-
-</td>
-</tr>
-</table>
-
-<img width="100%" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"/>
-
-## 📊 GitHub Statistics
+## 📂 My Public Repositories
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Subhra-prakash512&show_icons=true&theme=transparent&hide_border=true&title_color=818CF8&text_color=94A3B8&icon_color=38BDF8&rank_icon=github"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=818CF8&center=true&vCenter=true&width=650&lines=Explore+My+Projects;From+Ideas+to+Applications;Always+Building+Something+New"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Subhra-prakash512&layout=compact&theme=transparent&hide_border=true&title_color=818CF8&text_color=94A3B8"/>
+</div>
 
-<br><br>
+<!-- REPOSITORIES:START -->
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Subhra-prakash512&theme=transparent&hide_border=true&ring=818CF8&fire=38BDF8&currStreakLabel=818CF8&sideLabels=94A3B8&dates=64748B&currStreakNum=818CF8&sideNums=818CF8"/>
+<!-- REPOSITORIES:END -->
+
+<div align="center">
+
+**[Explore All My Repositories](https://github.com/Subhra-prakash512?tab=repositories)**
 
 </div>
 
