@@ -230,6 +230,27 @@ a practical digital product.
 
 <!-- REPOSITORIES:START -->
 
+**Total Public Repositories: 16**
+
+| 📁 Repository | 📝 Description | 💻 Language | ⭐ Stars |
+| :--- | :--- | :--- | :---: |
+| [Subhra-prakash512](https://github.com/Subhra-prakash512/Subhra-prakash512) | No description available. | — | 0 |
+| [port_back](https://github.com/Subhra-prakash512/port_back) | No description available. | PHP | 0 |
+| [Weather-update](https://github.com/Subhra-prakash512/Weather-update) | No description available. | JavaScript | 1 |
+| [Portfolio](https://github.com/Subhra-prakash512/Portfolio) | No description available. | CSS | 0 |
+| [SubhraPrakash](https://github.com/Subhra-prakash512/SubhraPrakash) | No description available. | CSS | 1 |
+| [JS-Base-Password-Generator](https://github.com/Subhra-prakash512/JS-Base-Password-Generator) | The JavaScript Base Password Generator is a lightweight and customizable tool that creates secure random passwords directly in the browser. It allows users to generate passwords of varying lengths and character sets without relying on external libraries or servers, ensuring both speed and privacy. | HTML | 0 |
+| [Temperature-converter-webpage](https://github.com/Subhra-prakash512/Temperature-converter-webpage) | No description available. | CSS | 0 |
+| [Eco-Diary](https://github.com/Subhra-prakash512/Eco-Diary) | No description available. | PHP | 0 |
+| [Video-player_google_drive](https://github.com/Subhra-prakash512/Video-player_google_drive) | No description available. | HTML | 0 |
+| [Real-Time-Bus-Tracking-System-Prototype-](https://github.com/Subhra-prakash512/Real-Time-Bus-Tracking-System-Prototype-) | No description available. | — | 1 |
+| [DonateYourBook](https://github.com/Subhra-prakash512/DonateYourBook) | No description available. | CSS | 0 |
+| [Portfolio-website-code](https://github.com/Subhra-prakash512/Portfolio-website-code) | No description available. | CSS | 0 |
+| [css-animation-](https://github.com/Subhra-prakash512/css-animation-) | No description available. | — | 0 |
+| [StudentRegisterationForm-HTML](https://github.com/Subhra-prakash512/StudentRegisterationForm-HTML) | StudentRegisterationForm using html | HTML | 0 |
+| [StudentRegisterationForm](https://github.com/Subhra-prakash512/StudentRegisterationForm) | No description available. | — | 0 |
+| [Subhra-Prakash-Maikap-](https://github.com/Subhra-prakash512/Subhra-Prakash-Maikap-) | No description available. | — | 0 |
+
 <!-- REPOSITORIES:END -->
 
 <div align="center">
